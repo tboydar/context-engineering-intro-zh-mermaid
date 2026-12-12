@@ -1,5 +1,7 @@
 # Context Engineering Template
 
+> **圖解版**　這個分支沿用 [GitYCC 的中文教材](https://github.com/GitYCC/context-engineering-intro-zh)，補上專案架構與工作流程的 Mermaid 圖。從[需求範例](INITIAL_EXAMPLE.md)到 [PRP 範本](PRPs/templates/prp_base.md)，最後可對照 [MCP 伺服器案例](use-cases/mcp-server/README.md)，看需求如何轉成實作計畫。
+
 ## 專案架構圖
 
 以下圖表展示了 Context Engineering 模板專案的整體架構，包含核心元件、PRP 工作流程和使用案例：
@@ -53,8 +55,8 @@ flowchart LR
 
 ```bash
 # 1. 複製此 template
-git clone https://github.com/GitYCC/context-engineering-intro-zh.git
-cd context-engineering-intro-zh
+git clone https://github.com/tboydar/context-engineering-intro-zh-mermaid.git
+cd context-engineering-intro-zh-mermaid
 
 # 2. 設置您的專案規則（可選 - 已提供 template）
 # 編輯 CLAUDE.md 以添加您的專案特定指導原則

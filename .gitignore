@@ -3,3 +3,7 @@ venv_linux
 __pycache__
 .ruff_cache
 .pytest_cache
+
+# Local editor history and per-user permissions
+/.history/
+/.claude/settings.local.json
